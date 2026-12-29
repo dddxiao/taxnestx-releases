@@ -9,7 +9,13 @@ This repository holds only the finished app and its signed updates. There is no 
 
 1. Open the latest release under **Releases** and download `TaxNestX-<version>-macos-arm64.dmg`.
 2. Open the .dmg and drag **TaxNestX** into **Applications**.
-3. The first time, right-click TaxNestX in Applications and choose **Open** (the app isn't notarized by Apple yet).
+3. Double-click TaxNestX. Until the app is notarized by Apple, macOS may say **"TaxNestX is damaged and can't be
+   opened"**. The file isn't damaged: macOS blocks downloaded apps that aren't notarized. To open it anyway, run this
+   once in Terminal, then double-click again:
+
+   ```
+   xattr -dr com.apple.quarantine /Applications/TaxNestX.app
+   ```
 
 ## Updates
 
