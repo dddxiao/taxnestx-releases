@@ -1,2 +1,20 @@
-# taxnestx-releases
-TaxNestX app downloads and signed updates (binaries only)
+# TaxNestX downloads
+
+TaxNestX prepares Canadian federal and Ontario income tax returns for your household, in plain questions,
+and fills in CRA's official forms. Everything stays on your computer, in a file encrypted with your password.
+
+This repository holds only the finished app and its signed updates. There is no source code here.
+
+## Install (Mac with Apple silicon)
+
+1. Open the latest release under **Releases** and download `TaxNestX-<version>-macos-arm64.dmg`.
+2. Open the .dmg and drag **TaxNestX** into **Applications**.
+3. The first time, right-click TaxNestX in Applications and choose **Open** (the app isn't notarized by Apple yet).
+
+## Updates
+
+On the start screen, click **Check for updates** (or tick "Check when TaxNestX starts"). Updates are signed;
+the app refuses any update whose signature doesn't match. Checking for updates sends no tax information.
+
+TaxNestX isn't certified for NETFILE yet: print and mail your return, or enter the same numbers in
+NETFILE-certified software.
